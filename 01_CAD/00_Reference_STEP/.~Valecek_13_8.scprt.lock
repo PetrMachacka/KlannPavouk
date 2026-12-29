@@ -2,9 +2,9 @@
   "host": "petr-B550M-DS3H",
   "user": "petr",
   "app": "0.75.0",
-  "pid": 10072,
-  "opened": 1798483136,
-  "refreshed": 1798499551,
-  "process_started": 1798483135,
+  "pid": 6360,
+  "opened": 1798557433,
+  "refreshed": 1798561544,
+  "process_started": 1798557432,
   "process_exe": "solidcraft"
 }
